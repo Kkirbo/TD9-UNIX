@@ -1,0 +1,40 @@
+legend{
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color:white;
+    background-color: gray;
+    border-radius: 5px;
+    font-weight: bold;
+}
+.div1{
+    display: inline-block;
+    margin-bottom: 10px;
+    width: 100px;
+    padding: 20px;
+}
+.div2{
+    display: inline;
+    width: 100px;
+}
+fieldset{
+    border: 3px solid red;
+    border-radius: 5px;
+}
+
+.champ{
+    margin-bottom: 10px;
+    padding-bottom: 25px;
+    border-style: solid;
+    border-radius: 5px;
+}
+
+.champ[value*=scrire]{
+    background-color: rgba(255, 115, 0, 0.856);
+    color: white;
+    padding-bottom: 0px;
+    width: 150px;
+    height: 30px;
+    border-style: none;
+}
